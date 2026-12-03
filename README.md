@@ -1,38 +1,34 @@
-# Hi, I'm Rithika 👋
+## Rithika Kalailingam
 
 B.Tech Information Technology graduate building backend and full-stack web
-applications. I work mostly in **Java with Spring Boot** and **Python with
-Flask**, with MySQL underneath and React on the front.
+applications. Java and Spring Boot, Python and Flask, MySQL, React.
 
-I'm currently looking for my first software role — open to backend, full-stack,
-QA and technical support positions, and available to start immediately.
-
-### What I work with
-
-**Languages** Java (Core, OOP, Collections), Python, SQL, JavaScript, C
-**Backend** Spring Boot, Spring MVC, Hibernate, REST APIs, Flask
-**Frontend** React, JavaScript, HTML5, CSS3, Bootstrap
-**Data** MySQL, MongoDB, Pandas, NumPy, Scikit-learn
-**Tools** Git, Postman, Maven, Eclipse, Spring Tool Suite
+Looking for my first software role -- backend, full-stack, QA or technical
+support. Available immediately.
 
 ### Projects
 
-**[Travel Management System](https://github.com/Rithika-22/TravelWebsite)** —
-a travel booking site: destination browsing, packages, bookings and reviews.
+**[travel-api](https://github.com/Rithika-22/travel-api)** · Spring Boot, MySQL
+REST backend for a travel booking site -- destinations, bookings with capacity
+limits, reviews. Nine integration tests.
+Front end: [TravelWebsite](https://github.com/Rithika-22/TravelWebsite)
 
-**[Test Case Reduction](https://github.com/Rithika-22/testcase-reduction)** —
-final-year project. Reduces a software test suite to its most relevant cases
-using Random Forest and SVM classifiers, with a React interface for uploading a
-test case file and downloading the reduced set.
+**[testcase-ml](https://github.com/Rithika-22/testcase-ml)** · Python, scikit-learn, Flask
+Ranks a test suite by predicted failure probability so it can be cut down.
+Random Forest and SVM with SMOTE resampling.
+Front end: [testcase-reduction](https://github.com/Rithika-22/testcase-reduction)
 
-**Terrain Classification** — team project. A convolutional neural network that
-classifies terrain as grassy, marshy, rocky or sandy from a single photograph,
-for traversability assessment. Reached 90.4% accuracy across four classes.
+**Terrain Classification** · Python, CNN · team project
+Classifies terrain as grassy, marshy, rocky or sandy from a photograph, for
+traversability assessment. 90.4% accuracy across four classes.
 
-### Reach me
+### Skills
 
-📧 ranjirithika@gmail.com
+`Java` `Spring Boot` `Spring MVC` `Hibernate` `REST APIs` `MySQL`
+`Python` `Flask` `scikit-learn` `pandas` `React` `JavaScript` `Git` `Postman`
 
-💼 [LinkedIn](https://www.linkedin.com/in/rithika-kalailingam-a488582a1/)
+### Contact
 
-📍 Coimbatore, Tamil Nadu
+ranjirithika@gmail.com ·
+[LinkedIn](https://www.linkedin.com/in/rithika-kalailingam-a488582a1/) ·
+Coimbatore, Tamil Nadu
