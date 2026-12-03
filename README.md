@@ -22,10 +22,15 @@ Front end: [testcase-reduction](https://github.com/Rithika-22/testcase-reduction
 Classifies terrain as grassy, marshy, rocky or sandy from a photograph, for
 traversability assessment. 90.4% accuracy across four classes.
 
+**Melanoma Detection** · Python, fastai, ResNet-34 · team project
+Classifies skin lesion images as benign or malignant. Fine-tuned on 11,879
+images; 92% accuracy on a balanced 2,000-image held-out test set, F1 0.92 on
+both classes. Served behind a Flask app.
+
 ### Skills
 
 `Java` `Spring Boot` `Spring MVC` `Hibernate` `REST APIs` `MySQL`
-`Python` `Flask` `scikit-learn` `pandas` `React` `JavaScript` `Git` `Postman`
+`Python` `Flask` `scikit-learn` `pandas` `fastai` `React` `JavaScript` `Git` `Postman`
 
 ### Contact
 
